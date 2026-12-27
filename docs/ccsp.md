@@ -23,3 +23,15 @@ One of the most benefitial features of CCSP is that it is very flexible to work 
 Of course, we haven't eliminated inter-iteration coupling. But by varying `p`, we can control how much resources the management of that coupling takes. The bigger the value, the more efficient we get, but the more time lag between planning.
 
 And importantly, it gives your energy - when you have it - somewhere to go. And it protects you, when you don't.
+
+## Skill design
+
+I want to make a skill for CCSP. It should be interactive, and simple. i'd go:
+
+`$ccsp new iteration let's go`
+
+and it would walk through the steps.
+
+It would write documents to `.ccsp` recording all the information.
+
+Importantly, this information is volatile. Next interation, it's gone. Hard drive corruption? gone. Nothing i can't afford to lose goes through ccsp. That information goes elsewhere.
